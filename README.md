@@ -30,8 +30,8 @@ Run attacks. See what logs they generate. Write rules to catch them.
 - [x] Sysmon deployment with SwiftOnSecurity config
 - [x] Splunk Universal Forwarder setup
 - [x] Log ingestion and parsing
-- [ ] Attack simulations (Mimikatz, Kerberoasting)
-- [ ] Detection rules with MITRE ATT&CK mapping
+- [x] Attack simulations (Mimikatz, Kerberoasting)
+- [x] Detection rules with MITRE ATT&CK mapping
 
 ## Quick Start
 
@@ -41,7 +41,7 @@ See [SETUP.md](SETUP.md) for full installation steps and troubleshooting.
 
 | MITRE ID | Technique | Status |
 |----------|-----------|--------|
-| T1003.001 | LSASS Memory Dump | Planned |
+| T1003.001 | LSASS Memory Dump | [Done](detections/T1003.001-lsass-dump/) |
 | T1558.003 | Kerberoasting | Planned |
 | T1021.001 | RDP Lateral Movement | Planned |
 
@@ -51,8 +51,8 @@ See [SETUP.md](SETUP.md) for full installation steps and troubleshooting.
 edr-detection-lab/
 ├── README.md
 ├── SETUP.md           # Installation guide + lessons learned
-├── configs/           # Sysmon config, Splunk inputs.conf
-└── detections/        # SPL rules (coming soon)
+└── detections/        # Detection rules with evidence
+    └── T1003.001-lsass-dump/
 ```
 
 ## Why I Built This
