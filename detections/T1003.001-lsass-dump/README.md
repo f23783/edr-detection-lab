@@ -37,7 +37,7 @@ Invoke-AtomicTest T1003.001 -TestNumbers 2
 ![Splunk showing the detection](T1003.001%20-%20LSASS%20Credential%20Dumping%20(comsvcs.dll)%20-%20splunk.png)
 
 ### Test Execution
-![Atomic Red Team test](T1003.001%20-%20LSASS%20Credential%20Dumping%20(comsvcs.dll)%20-%20powershell.png)
+![Atomic Red Team test](T1003.001%20-%20LSASS%20Credential%20Dumping%20(comsvcs.dll)%20-%20PowerShell.png)
 
 ## What I Learned
 
